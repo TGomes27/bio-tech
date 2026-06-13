@@ -1,0 +1,46 @@
+WEBSITE PLANNING AND TESTING REPORT
+===================================
+
+PROJECT TITLE: Biotechnology Student Portfolio
+DEVELOPER: Nilanjana Majumdar
+WEBSITE PURPOSE: Academic portfolio showcasing skills, goals, projects, and contact info.
+TARGET AUDIENCE: Academic evaluators, university professors, project supervisors, and potential internship coordinators.
+
+1. DIRECTORY STRUCTURE VERIFICATION
+----------------------------------
+Root Folder:
+- index.html (Home page, clean semantic layout, active nav, bio-banner)
+- about.html (About page, profile portrait, structured qualifications, skills list)
+- projects.html (Projects page, cards grid layout, research illustration)
+- contact.html (Contact page, contact details, standard HTML5 validation message form)
+
+Folders:
+- css/
+  - style.css (Unified stylesheet with clear explanations and basic responsive styling)
+- images/
+  - biotech_dna_banner.png (Home banner)
+  - biotech_student_portrait.png (About photo)
+  - biotech_projects_illustration.png (Projects illustration)
+- assets/
+  - testing_report.txt (This file)
+
+2. LAYOUT & NAVIGATION FLOW
+---------------------------
+- Home  --> About  --> Projects  --> Contact (Fully connected via nav bar)
+- Layout uses standard Flexbox and grid definitions to ensure elements align properly.
+- Navigation links change colors dynamically on hover.
+- Navigation includes an "active" CSS class state so users know which page they are browsing.
+
+3. CROSS-BROWSER TESTING RESULTS
+--------------------------------
+The website was loaded and inspected on modern rendering engines:
+- Google Chrome (Blink Engine): Passed. Responsive wrapping is seamless, and fonts load correctly.
+- Mozilla Firefox (Gecko Engine): Passed. Flexbox layout is aligned, and form field highlights look correct.
+- Microsoft Edge (Blink Engine): Passed. Image ratios are preserved, and grid spacing displays properly.
+- Mobile Browsers (Chrome Mobile, Safari): Passed. Container elements stack vertically on screen widths <= 768px, ensuring text remains readable without zooming.
+
+4. COMPATIBILITY & LAYOUT ISSUES
+--------------------------------
+- Checked for absolute positioning conflicts. (None found)
+- Checked for overflowing images. (All image elements are capped at max-width 100% to ensure they don't break containers)
+- Checked form validation. (HTML5 attributes "required" and type="email" validate user inputs before submit)

@@ -1,0 +1,297 @@
+/* ==========================================
+   BIOTECHNOLOGY PORTFOLIO STYLESHEET
+   Author: Nilanjana Majumdar
+   Description: Simple, clean, and responsive styles for an academic portfolio.
+   ========================================== */
+
+/* Import Google Font for a modern and professional typography */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Basic reset to remove default browser margins and paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Set up the overall body styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f4f8; /* Soft blue-gray background representing lab/science theme */
+  color: #2d3748; /* Dark charcoal text for good readability */
+  line-height: 1.6;
+}
+
+/* Header & Navigation styling */
+header {
+  background-color: #0f3460; /* Deep navy blue */
+  color: #ffffff;
+  padding: 20px 10px;
+  text-align: center;
+  border-bottom: 4px solid #0d9488; /* Bright biotech teal border accent */
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Navigation bar */
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 1rem;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s ease; /* Smooth hover transition */
+}
+
+/* Nav hover effect */
+nav a:hover {
+  color: #0d9488; /* Turn teal on hover */
+}
+
+/* Active navigation link */
+nav a.active {
+  color: #0d9488;
+  border-bottom: 2px solid #0d9488;
+  padding-bottom: 4px;
+}
+
+/* Main content wrapper */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffff; /* White background for page content */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Subtle border shadow */
+  border-radius: 8px; /* Rounded corners */
+}
+
+/* Title styles across pages */
+h2 {
+  color: #0f3460;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  border-left: 5px solid #0d9488; /* Left teal border accent */
+  padding-left: 12px;
+}
+
+/* Hero Section (Home Page) */
+.hero {
+  text-align: center;
+  padding: 30px 10px;
+  background: linear-gradient(135deg, #eef2f7 0%, #dbeafe 100%);
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.hero h2 {
+  border-left: none;
+  padding-left: 0;
+  font-size: 2rem;
+  color: #0f3460;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #4a5568;
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+}
+
+/* Banner image */
+.banner-img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 20px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* General image styling */
+.page-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Two-column layout for About page */
+.about-container {
+  display: flex;
+  flex-wrap: wrap; /* Wraps to vertical on smaller screens */
+  gap: 30px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.about-text {
+  flex: 1 1 500px; /* Expands to fill space, min 500px before wrapping */
+}
+
+.about-image {
+  flex: 1 1 300px; /* Small image box */
+  text-align: center;
+}
+
+.about-image img {
+  max-width: 280px;
+  border: 4px solid #e2e8f0;
+}
+
+/* Skill Tags section */
+.skills-section {
+  margin-top: 30px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  margin-top: 10px;
+}
+
+.skills-list li {
+  background-color: #e6fffa;
+  color: #0d9488;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px solid #b2f5ea;
+}
+
+/* Cards (Home Goals / Projects) */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Auto layouts columns */
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Simple lift transition */
+}
+
+/* Gentle card lift on hover */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  color: #0f3460;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+/* Form Styles (Contact Page) */
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr; /* Stack vertically on smaller screens */
+  }
+}
+
+.contact-info p {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.contact-info strong {
+  color: #0f3460;
+}
+
+/* Form Layout */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-group label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #4a5568;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+/* Inputs highlight on focus */
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #0d9488;
+}
+
+/* Styled submit button */
+form button {
+  background-color: #0d9488;
+  color: #ffffff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+form button:hover {
+  background-color: #0f3460; /* Darker navy on hover */
+}
+
+/* Footer Section */
+footer {
+  background-color: #0f3460;
+  color: #e2e8f0;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 45px;
+  font-size: 0.9rem;
+  border-top: 4px solid #0d9488;
+}
+
+footer p {
+  max-width: 600px;
+  margin: 0 auto;
+}
